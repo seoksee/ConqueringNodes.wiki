@@ -1,5 +1,5 @@
 ## Project Progress Report 
-**Last modified date: ** <br>
+**Last modified date:** <br>
 The Progress: <br>
 1. <br>
 2. <br>
