@@ -54,7 +54,6 @@
       <td>
          <ul>
             <li>Manage and ensure the team progress</li>
-            <li>Call meetings</li>
             <li>Assign team members' responsibilities</li>
             <li>Develop program code</li>
             <li>Design the GUI</li>
