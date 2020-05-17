@@ -53,9 +53,14 @@
       <td>Quah Jia Kai</td>
       <td>
          <ul>
-            <li>Ensure the team progress</li>
+            <li>Manage and ensure the team progress</li>
             <li>Call meetings</li>
-         <ul>
+            <li>Assign team members' responsibilities</li>
+            <li>Develop program code</li>
+            <li>Design the GUI</li>
+            <li>Update project progress</li>
+            <li>Test program code</li>
+         </ul>
       </td>
     </tr>
     <tr>
@@ -64,9 +69,13 @@
       <td>Tan Seok See</td>
       <td>
          <ul>
-            <li></li>
-            <li></li>
-         <ul>
+            <li>Create Whatsapp group and GitHub repository</li>
+            <li>Develop program code</li>
+            <li>Design data structure</li>
+            <li>Update project progress</li>
+            <li>Test program code</li>
+            <li>Organize the wiki in GitHub</li>
+         </ul>
       </td>
     </tr>
     <tr>
@@ -75,9 +84,12 @@
       <td>Yeap Eon Sein</td>
       <td>
          <ul>
-            <li></li>
-            <li></li>
-         <ul>
+            <li>Develop program code</li>
+            <li>Design data structure</li>
+            <li>Update project progress</li>
+            <li>Prepare documentation</li>
+            <li>Test program code</li>
+         </ul>
       </td>
     </tr>
     <tr>
@@ -86,9 +98,12 @@
       <td>Lew Hooy Ye</td>
       <td>
          <ul>
-            <li></li>
-            <li></li>
-         <ul>
+            <li>Develop program code</li>
+            <li>Display the result as a table</li>
+            <li>Update project progress</li>
+            <li>Test program code</li>
+            <li>Draw project flowcharts and diagrams</li>
+         </ul>
       </td>
     </tr>
   </tbody>
