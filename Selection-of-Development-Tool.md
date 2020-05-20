@@ -1,5 +1,20 @@
 ## Selection of Development Tool
-<ul>
-<li>Git: for version control and wiki</li>
-<li>IntelliJ/NetBeans: text editor for Java program</li>
-</ul>
+<table>
+   <tr>
+      <th>Tools</th>
+      <th>Description</th>
+   </tr>
+<tr>
+   <td>Java</td>
+   <td>A programming language that is using Object-Oriented Programming(OOP) to develop projects. It can be used to 
+created a complete application and it supports concurrent programming and outstanding GUI.</td>
+</tr>
+<tr>
+   <td>Git</td>
+   <td>Used for version control and wiki update on the project</td>
+</tr>
+<tr>
+   <td>IntelliJ/NetBeans</td>
+   <td>Integrated development environment (IDE) written in Java for developing computer software.</td>
+</tr>
+</table>
