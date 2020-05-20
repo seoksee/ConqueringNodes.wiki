@@ -6,7 +6,8 @@ The Progress: <br>
 3. <br>
 
 The problem encountered and solution: <br>
-1. <strong>Problem:</strong> wanted to use drawOval method to plot the nodes but it only allows us to plot on int x-y plane<br>
-   <strong>Solution:</strong> use Ellipse2D.Float to plot the circle and Graphics2D.fill(circle) to fill the circle with black color.
-2. <br>
+1. *Problem:* wanted to use drawOval method to plot the nodes but it only allows us to plot on int xy-plane<br>
+   *Solution:* use Ellipse2D.Float to plot the circle and Graphics2D.fill(circle) to fill the circle with black color.
+2. *Problem:* for coordinates of (*,0) to (*,30) will not be shown on the JFrame because the region is taken by title bar.<br>
+   *Solution:* set the coordinates of y to be from 30-1030 to keep the plane to be 1000x1000.
 3. <br>
