@@ -1,4 +1,3 @@
-## Selection of Development Tool
 <table>
    <tr>
       <th>Language</th>
