@@ -1,2 +1,2 @@
-## Short Demo Video
-Under Construction
+Please click on the link to watch the first short demo video:
+[First Short Demo Video](https://www.loom.com/share/b372895fefcd4916a498bba8953ac717)
