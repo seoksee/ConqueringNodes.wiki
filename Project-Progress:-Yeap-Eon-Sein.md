@@ -6,7 +6,7 @@ The Progress: <br>
 3. <br>
 
 The problem encountered and solution: <br>
-1. **Problem**: Initially store the data in string but difficult to retrieve. 
+1. **Problem**: Initially store the data in string but difficult to retrieve. <br>
    **Solution**: Change to store the date in object form.
 2. <br>
 3. <br>
