@@ -1,4 +1,4 @@
-Below are the Flow Chart and Class Diagram.
+Below are the Flow Charts.
 ## General Flow Chart
 <a href="https://ibb.co/0MGFc9R"><img src="https://i.ibb.co/qsrWdg3/Concurrent-Programming-Flowchart-General-Flowchart.jpg" alt="Concurrent-Programming-Flowchart-General-Flowchart" border="0"></a>
 ## Thread Process Flow Chart
