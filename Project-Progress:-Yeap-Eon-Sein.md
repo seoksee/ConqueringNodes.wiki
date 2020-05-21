@@ -1,7 +1,7 @@
 ## Project Progress Report 
 **Last modified date:** <br>
 The Progress: <br>
-1. <br> Explore the data structure to store the console lines to files for retrieval in future.
+1. <br>Explore the data structure to store the console lines to files for retrieval in future.
 2. <br>
 3. <br>
 
