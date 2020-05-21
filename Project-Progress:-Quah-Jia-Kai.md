@@ -6,7 +6,7 @@ The Progress: <br>
 3. <br>
 
 The problem encountered and solution: <br>
-1. Problem: The display of the plotting point is out of the frame
-   Solution: Adjust the screen resolution to 100%. <br>
+1. **Problem**: The display of the plotting point is out of the frame <br>
+   **Solution**: Adjust the screen resolution to 100%. <br>
 2. <br>
 3. <br>
