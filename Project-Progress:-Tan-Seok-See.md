@@ -1,9 +1,11 @@
 ## Project Progress Report 
-**Last modified date:** 20/5/2020 <br>
+**Last modified date:** 12/6/2020 <br>
 The Progress: <br>
 1. Create nodes with user input n<br>
 2. Display the nodes on a graph<br>
 3. Helped in drawing the flowchart for program design.<br>
+4. Add edges by choosing 2 nodes randomly which are not attached to any lines.<br>
+5. Display the edges on JFrame.
 
 The problem encountered and solution: <br>
 1. **Problem:** wanted to use *drawOval* method to plot the nodes but it only allows us to plot on int xy-plane<br>
