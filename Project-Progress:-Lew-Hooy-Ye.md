@@ -1,5 +1,5 @@
 ## Project Progress Report 
-**Last modified date:** <br>
+**Last modified date:13 June 2020 <br>
 The Progress: <br>
 1. Discuss with group members on the process flow of the program.
 2. Draw the flowchart of the program.
