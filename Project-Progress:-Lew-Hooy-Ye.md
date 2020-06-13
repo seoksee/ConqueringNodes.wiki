@@ -3,7 +3,8 @@
 The Progress: <br>
 1. Discuss with group members on the process flow of the program.
 2. Draw the flowchart of the program.
-3. <br>
+3. Follow up with the program code that have done.
+4. Have meeting an discuss the problems we met together. 
 
 The problem encountered and solution: <br>
 1. **Problem:** It is too complex to draw the whole flowchart together.<br>
