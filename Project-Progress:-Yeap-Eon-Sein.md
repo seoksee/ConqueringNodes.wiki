@@ -1,5 +1,5 @@
 ## Project Progress Report 
-**Last modified date: 13/6/2020** <br>
+**Last modified date: 23/6/2020** <br>
 The Progress: <br>
 1. Discuss with team member and understand the question and requirement, plan the project together and distribute the tasks.
 2. Explore the data structure to store the lines in our game board to connect the nodes.
