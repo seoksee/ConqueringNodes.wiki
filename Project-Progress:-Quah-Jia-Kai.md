@@ -12,7 +12,7 @@ The Progress: <br>
   </tr>
   <tr>
     <td>21/05</td>
-    <td>Exploring using GUI to capture user</td>
+    <td>Exploring using GUI to capture user input</td>
   </tr>
   <tr>
     <td>22/06</td>
