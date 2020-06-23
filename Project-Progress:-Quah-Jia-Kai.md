@@ -20,7 +20,7 @@ The Progress: <br>
   </tr>
   <tr>
     <td>22/06</td>
-    <td>Create a Message Dialog to capture user input</td>
+    <td>Create a Message Dialog to capture user input and handle errors</td>
   </tr>
 </table>
 
