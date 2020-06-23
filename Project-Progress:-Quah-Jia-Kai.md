@@ -18,6 +18,10 @@ The Progress: <br>
     <td>22/06</td>
     <td>Refactor the code and add ThreadCountTable</td>
   </tr>
+  <tr>
+    <td>22/06</td>
+    <td>Create a Message Dialog to capture user input</td>
+  </tr>
 </table>
 
 The problem encountered and solution: <br>
@@ -36,9 +40,14 @@ The problem encountered and solution: <br>
         <li>Pass a paratemer of array that store column</li></td>
   </tr>
   <tr>
-    <td>The color of edge is not obvious with the white background</td>
+    <td>The color of edge is not obvious with a white background</td>
     <td><li>Change the backgroun to grey</li>
         <li>Make a series of default color of edges</li>
         <li>Avoid using grey edge</li></td>
+  </tr>
+  <tr>
+    <td>The program does not validate the user input</td>
+    <td><li>Make a number format checking on user input</li>
+        <li>Return error messages to user and ask user to reenter values</li></td>
   </tr>
 </table>
