@@ -7,7 +7,8 @@ The Progress: <br>
 4. Add edges by choosing 2 nodes randomly which are not attached to any lines.<br>
 5. Display the edges on JFrame.
 6. Create multi-threads to form the edges.
-6. Display edges with different colors, according to the threads.
+7. Display edges with different colors, according to the threads.
+8. Count attempts of each thread and exit the program when attempt>20.
 
 The problem encountered and solution: <br>
 1. **Problem:** wanted to use *drawOval* method to plot the nodes but it only allows us to plot on int xy-plane<br>
